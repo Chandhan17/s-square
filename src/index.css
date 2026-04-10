@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color: #111111;
+    background: #f9f6ef;
+    font-family: 'Manrope', sans-serif;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(circle at 90% 10%, rgba(197, 164, 92, 0.16), transparent 40%),
+      linear-gradient(180deg, #f9f6ef 0%, #ffffff 60%);
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+.hero-pattern {
+  background-image:
+    linear-gradient(110deg, rgba(255, 255, 255, 0.12) 25%, transparent 25%),
+    linear-gradient(290deg, rgba(197, 164, 92, 0.25) 25%, transparent 25%);
+  background-size: 60px 60px;
+}
